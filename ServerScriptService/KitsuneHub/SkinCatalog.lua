@@ -1,0 +1,43 @@
+-- Catálogo de visuais permitidos pelo próprio jogo.
+-- Adicione presets aqui. As propriedades são aplicadas pelo servidor.
+return {
+    {
+        Id = "kitsune_default",
+        Name = "Kitsune clássico",
+        Category = "Clássicas",
+        Description = "Visual escuro com detalhes roxos, definido pelo jogo.",
+        Color = Color3.fromRGB(35, 27, 48),
+        Accent = Color3.fromRGB(139, 48, 255),
+        BodyTypeScale = 0.15,
+        HeightScale = 1,
+        WidthScale = 0.9,
+        DepthScale = 0.9,
+        HeadScale = 1,
+    },
+    {
+        Id = "shadow",
+        Name = "Shadow",
+        Category = "Especiais",
+        Description = "Preset escuro e discreto.",
+        Color = Color3.fromRGB(20, 20, 28),
+        Accent = Color3.fromRGB(90, 70, 130),
+        BodyTypeScale = 0,
+        HeightScale = 1,
+        WidthScale = 0.92,
+        DepthScale = 0.92,
+        HeadScale = 0.98,
+    },
+    {
+        Id = "neon",
+        Name = "Neon",
+        Category = "Especiais",
+        Description = "Preset com cores mais vivas.",
+        Color = Color3.fromRGB(45, 25, 70),
+        Accent = Color3.fromRGB(175, 80, 255),
+        BodyTypeScale = 0.3,
+        HeightScale = 1.02,
+        WidthScale = 0.9,
+        DepthScale = 0.9,
+        HeadScale = 1,
+    },
+}
